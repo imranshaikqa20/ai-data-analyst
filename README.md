@@ -180,7 +180,7 @@ One of the major use cases is automation of repetitive data analysis tasks. It r
 
 <img src="./Screenshots/RegisterPage.png" width="800"/>
 
-<img src="./Screenshots/RegisterSuccessful.png" width="800"/>
+<img src="./Screenshots/RegisterSuccessfull.png" width="800"/>
 
 The registration functionality enables new users to create an account in the system by providing necessary details such as name, email, and password. It validates user inputs to ensure that correct and complete information is entered. The system prevents duplicate registrations by checking for unique email addresses. Once the registration is successful, a confirmation message is displayed to inform the user. This feature allows users to gain access to the application by creating their own credentials. It also ensures secure storage of user information in the backend. The registration module supports user-specific data access and personalization. It can be further extended with email verification or password strength validation. This feature is essential for managing user accounts efficiently. Overall, it provides an easy and secure way for new users to join the platform.
 
@@ -227,7 +227,7 @@ The logout option allows users to securely exit the application after completing
 
 
 
-<img src="./Screenshots/UploadCSVFile.png" width="800"/>
+<img src="./Screenshots/UploadCSVFIle.png" width="800"/>
 
 <img src="./Screenshots/UploadDialogBox.png" width="800"/>
 
@@ -263,7 +263,7 @@ The chatbox provides an interactive interface for users to communicate with the 
 
 
 
-<img src="./Screenshots/AIAnalyzingData.png" width="800"/>
+<img src="./Screenshots/AIAnalizingData.png" width="800"/>
 
 
 
@@ -287,7 +287,7 @@ The chat view displays the interaction between the user and the AI system in a c
 
 
 
-<img src="./Screenshots/BarChartView.png" width="800"/>
+<img src="./Screenshots/BarChatView.png" width="800"/>
 
 
 
@@ -309,7 +309,7 @@ The line chart is used to display trends over time or continuous data. It connec
 
 
 
-<img src="./Screenshots/PieChartView.png" width="800"/>
+<img src="./Screenshots/PieChatView.png" width="800"/>
 
 The pie chart is used to represent data distribution in the form of percentages. It divides the dataset into slices, where each slice represents a category. This helps users understand the proportion of each category relative to the whole. It is simple, intuitive, and visually appealing. The chart updates dynamically based on the dataset. Different colors are used to distinguish between categories. It is useful for comparing parts of a whole. Users can quickly grasp distribution patterns. It simplifies complex data into an easy-to-understand format. Overall, it is effective for showing proportional relationships.
 
