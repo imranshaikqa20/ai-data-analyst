@@ -178,9 +178,9 @@ One of the major use cases is automation of repetitive data analysis tasks. It r
 
 
 
-<img src="./screenshots/RegisterPage.png" width="800"/>
+<img src="./Screenshots/RegisterPage.png" width="800"/>
 
-<img src="./screenshots/RegisterSuccessful.png" width="800"/>
+<img src="./Screenshots/RegisterSuccessful.png" width="800"/>
 
 The registration functionality enables new users to create an account in the system by providing necessary details such as name, email, and password. It validates user inputs to ensure that correct and complete information is entered. The system prevents duplicate registrations by checking for unique email addresses. Once the registration is successful, a confirmation message is displayed to inform the user. This feature allows users to gain access to the application by creating their own credentials. It also ensures secure storage of user information in the backend. The registration module supports user-specific data access and personalization. It can be further extended with email verification or password strength validation. This feature is essential for managing user accounts efficiently. Overall, it provides an easy and secure way for new users to join the platform.
 
@@ -190,11 +190,11 @@ The registration functionality enables new users to create an account in the sys
 
 
 
-<img src="./screenshots/LoginPage.png" width="800"/>
+<img src="./Screenshots/LoginPage.png" width="800"/>
 
-<img src="./screenshots/LoginSuccessfull.png" width="800"/>
+<img src="./Screenshots/LoginSuccessfull.png" width="800"/>
 
-<img src="./screenshots/LoginUser.png" width="800"/>
+<img src="./Screenshots/LoginUser.png" width="800"/>
 
 The login functionality allows registered users to securely access the application using their credentials such as email or username and password. It ensures proper authentication by verifying the entered details with the backend system. This feature helps in protecting user data and prevents unauthorized access to the platform. Once the credentials are validated successfully, the user is redirected to the dashboard where they can start using the application. In case of incorrect login details, appropriate error messages are displayed to guide the user. The system maintains user sessions during active usage for a seamless experience. It also improves security by restricting access only to authenticated users. The login module can be further enhanced with features like OTP verification or password encryption. It plays a critical role in maintaining data privacy and security. Overall, it acts as the secure entry point to the application.
 
@@ -206,7 +206,7 @@ The login functionality allows registered users to securely access the applicati
 
 
 
-<img src="./screenshots/Dashboard.png" width="800"/>
+<img src="./Screenshots/Dashboard.png" width="800"/>
 
 The dashboard serves as the main interface of the application after a user successfully logs in. It provides an overview of the uploaded data, insights, and available features in a single place. Users can easily navigate to different functionalities such as uploading data, viewing charts, or interacting with the AI system. The dashboard may display summary statistics, quick insights, and visual elements to help users understand data at a glance. It enhances user experience by centralizing all controls and information. The interface is designed to be simple, interactive, and user-friendly. It dynamically updates based on user actions and uploaded datasets. The dashboard helps users quickly access important tools without confusion. It acts as a control panel for managing all operations. Overall, it plays a key role in improving usability and efficiency.
 
@@ -216,7 +216,7 @@ The dashboard serves as the main interface of the application after a user succe
 
 ## Logout Option 
 
-<img src="./screenshots/LogoutOption.png" width="800"/>
+<img src="./Screenshots/LogoutOption.png" width="800"/>
 
 The logout option allows users to securely exit the application after completing their tasks. It terminates the active user session and clears authentication data to prevent unauthorized access. This feature ensures that sensitive information remains protected, especially when using shared devices. Once the user clicks on logout, they are redirected back to the login page. It also helps in maintaining session management and system security. Overall, the logout option provides a safe and reliable way to end user sessions.
 
@@ -227,11 +227,11 @@ The logout option allows users to securely exit the application after completing
 
 
 
-<img src="./screenshots/UploadCSVFile.png" width="800"/>
+<img src="./Screenshots/UploadCSVFile.png" width="800"/>
 
-<img src="./screenshots/UploadDialogBox.png" width="800"/>
+<img src="./Screenshots/UploadDialogBox.png" width="800"/>
 
-<img src="./screenshots/FileUploadedSuccessfull.png" width="800"/>
+<img src="./Screenshots/FileUploadedSuccessfull.png" width="800"/>
 
 
 
@@ -245,9 +245,9 @@ The upload CSV feature allows users to import datasets into the system for analy
 
 
 
-<img src="./screenshots/ChatBox.png" width="800"/>
+<img src="./Screenshots/ChatBox.png" width="800"/>
 
-<img src="./screenshots/ChatBoxChat.png" width="800"/>
+<img src="./Screenshots/ChatBoxChat.png" width="800"/>
 
 
 
@@ -263,7 +263,7 @@ The chatbox provides an interactive interface for users to communicate with the 
 
 
 
-<img src="./screenshots/AIAnalyzingData.png" width="800"/>
+<img src="./Screenshots/AIAnalyzingData.png" width="800"/>
 
 
 
@@ -274,7 +274,7 @@ The AI analysis feature is the core component of the system that processes and i
 
 ## Chat View
 
-<img src="./screenshots/ChatView.png" width="800"/>
+<img src="./Screenshots/ChatView.png" width="800"/>
 
 
 
@@ -287,7 +287,7 @@ The chat view displays the interaction between the user and the AI system in a c
 
 
 
-<img src="./screenshots/BarChartView.png" width="800"/>
+<img src="./Screenshots/BarChartView.png" width="800"/>
 
 
 
@@ -299,7 +299,7 @@ The bar chart visualization is used to compare values across different categorie
 
 
 
-<img src="./screenshots/LineChatView.png" width="800"/>
+<img src="./Screenshots/LineChatView.png" width="800"/>
 
 The line chart is used to display trends over time or continuous data. It connects data points with a line to show progression or changes. This visualization helps users identify patterns such as growth, decline, or fluctuations. It is especially useful for time-series data analysis. The chart updates dynamically based on user input or selected dataset. It provides a smooth and continuous representation of data. Users can easily track relationships between variables. It is commonly used for forecasting and trend analysis. The visual clarity makes it easy to interpret complex data. Overall, it is ideal for analyzing changes over time.
 
@@ -309,7 +309,7 @@ The line chart is used to display trends over time or continuous data. It connec
 
 
 
-<img src="./screenshots/PieChartView.png" width="800"/>
+<img src="./Screenshots/PieChartView.png" width="800"/>
 
 The pie chart is used to represent data distribution in the form of percentages. It divides the dataset into slices, where each slice represents a category. This helps users understand the proportion of each category relative to the whole. It is simple, intuitive, and visually appealing. The chart updates dynamically based on the dataset. Different colors are used to distinguish between categories. It is useful for comparing parts of a whole. Users can quickly grasp distribution patterns. It simplifies complex data into an easy-to-understand format. Overall, it is effective for showing proportional relationships.
 
@@ -320,11 +320,11 @@ The pie chart is used to represent data distribution in the form of percentages.
 
 
 
-<img src="./screenshots/DownloadChat.png" width="800"/>
+<img src="./Screenshots/DownloadChat.png" width="800"/>
 
 
 
-<img src="./screenshots/TableDataDownload.png" width="800"/>
+<img src="./Screenshots/TableDataDownload.png" width="800"/>
 
 The download feature allows users to export data and analysis results from the system. Users can download tables, charts, or chat outputs for offline use. It supports formats such as PDF or other file types. This feature is useful for sharing reports and insights with others. It enhances the practicality of the application in real-world scenarios. The download process is simple and quick. It ensures that data is preserved in a structured format. Users can store results for future reference. It improves reporting and documentation capabilities. Overall, it adds value by enabling easy data export and sharing.
 
@@ -332,7 +332,7 @@ The download feature allows users to export data and analysis results from the s
 
 ## Table View 
 
-<img src="./screenshots/TableView.png" width="800"/>
+<img src="./Screenshots/TableView.png" width="800"/>
 
 The table view displays the uploaded dataset in a structured format of rows and columns. Each row represents a record, and each column represents an attribute. It allows users to easily read and explore the data. The table supports scrolling for handling large datasets. It provides a clear and organized way to view raw data. Users can analyze data before applying visualizations. The table updates dynamically after file upload. It acts as the foundation for further analysis. The simple layout ensures easy understanding. Overall, it is the core component for displaying data.
 
@@ -342,7 +342,7 @@ The table view displays the uploaded dataset in a structured format of rows and 
 
 
 
-<img src="./screenshots/TableSearchOption.png" width="800"/>
+<img src="./Screenshots/TableSearchOption.png" width="800"/>
 
 
 
@@ -352,7 +352,7 @@ The table search option is a powerful feature that allows users to quickly filte
 
 ## Insight View 
 
-<img src="./screenshots/InsightView.png" width="800"/>
+<img src="./Screenshots/InsightView.png" width="800"/>
 
 
 
