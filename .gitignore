@@ -1,0 +1,17 @@
+# Node
+node_modules/
+
+# React
+build/
+
+# Cache
+.cache/
+
+# Java
+target/
+
+# Logs
+*.log
+
+# Env
+.env
